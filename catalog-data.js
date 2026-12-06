@@ -1676,7 +1676,62 @@ window.WLW_CATALOG = {
   "title": "The Center of the World",
   "year": 2001,
   "poster": "the-center-of-the-world.jpg"
-}
+},
+      {
+        "title": "The Female Closet",
+        "year": 1998,
+        "poster": "the-female-closet.jpg"
+      },
+      {
+        "title": "In the Summer Rain",
+        "year": 2024,
+        "poster": "in-the-summer-rain.jpg"
+      },
+      {
+        "title": "Side Effects",
+        "year": 2013,
+        "poster": "side-effects.jpg"
+      },
+      {
+        "title": "Last Call at Maud's",
+        "year": 1993,
+        "poster": "last-call-at-mauds.jpg"
+      },
+      {
+        "title": "Meeting Marsha",
+        "year": 2026,
+        "poster": "meeting-marsha.jpg"
+      },
+      {
+        "title": "I Didn't Like You",
+        "year": 2026,
+        "poster": "i-didnt-like-you.jpg"
+      },
+      {
+        "title": "Appropriate Behavior",
+        "year": 2015,
+        "poster": "appropriate-behavior.jpg"
+      },
+      {
+        "title": "BloodSisters: Leather, Dykes and Sadomasochism",
+        "year": 1995,
+        "poster": "bloodsisters-leather-dykes-and-sadomasochism.jpg"
+      },
+      {
+        "title": "Six Degrees of Separation",
+        "year": 1993,
+        "poster": "six-degrees-of-separation.jpg"
+      },
+      {
+        "title": "It's in the Water",
+        "year": 1997,
+        "poster": "its-in-the-water.jpg"
+      },
+      {
+        "title": "Standing Still",
+        "year": 2005,
+        "poster": "standing-still.jpg"
+      }
     ]
   }
 };
