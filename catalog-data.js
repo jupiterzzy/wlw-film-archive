@@ -43,6 +43,11 @@ window.WLW_CATALOG = {
         "poster": "blind-love.jpg"
       },
       {
+        "title": "Ephemera",
+        "year": 2026,
+        "poster": "ephemera.jpg"
+      },
+      {
         "title": "Girlfriends",
         "year": 2025,
         "poster": "girlfriends.jpg"
@@ -499,7 +504,42 @@ window.WLW_CATALOG = {
   "title": "Upon Her Lips: Pure Feels",
   "year": 2021,
   "poster": "upon-her-lips-pure-feels.jpg"
-}
+},
+      {
+        "title": "Clara's Summer",
+        "year": 2004,
+        "poster": "claras-summer.jpg"
+      },
+      {
+        "title": "Kiss Me!",
+        "year": 2017,
+        "poster": "kiss-me.jpg"
+      },
+      {
+        "title": "Out of Love",
+        "year": 2025,
+        "poster": "out-of-love.jpg"
+      },
+      {
+        "title": "Another Day",
+        "year": 2026,
+        "poster": "another-day.jpg"
+      },
+      {
+        "title": "A Woman's Life",
+        "year": 2026,
+        "poster": "a-womans-life.jpg"
+      },
+      {
+        "title": "A Woman's Love",
+        "year": 2001,
+        "poster": "a-womans-love.jpg"
+      },
+      {
+        "title": "The Page Turner",
+        "year": 2006,
+        "poster": "the-page-turner.jpg"
+      }
     ]
   },
   "GEO": {
