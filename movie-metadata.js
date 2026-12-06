@@ -4526,5 +4526,32 @@ window.WLW_MOVIE_METADATA = {
     "poster": "https://image.tmdb.org/t/p/w500/gv51QIOoTftngJK9MUaP6pEHIyO.jpg",
     "tmdbId": "84354",
     "posterLanguage": "es"
+  },
+  "Another Way": {
+    "year": 1982,
+    "aliases": [
+      "Egymásra nézve",
+      "另一个天堂"
+    ],
+    "genres": [
+      "drama",
+      "history"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5pAhdDMbrPAhP8WWkvhprUxZB4T.jpg",
+    "tmdbId": "100215",
+    "posterLanguage": "hu"
+  },
+  "Love, Spells and All That": {
+    "year": 2021,
+    "aliases": [
+      "Aşk, Büyü, vs."
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/jOSqkvmwk3YFOxNS18xPsZpmmNx.jpg",
+    "tmdbId": "636553",
+    "posterLanguage": "tr"
   }
 };
