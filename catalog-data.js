@@ -154,6 +154,11 @@ window.WLW_CATALOG = {
         "title": "Reaching for the Moon",
         "year": 2013,
         "poster": "reaching-for-the-moon.jpg"
+      },
+      {
+        "title": "Trago Seu Amor",
+        "year": 2026,
+        "poster": "trago-seu-amor.jpg"
       }
     ]
   },
@@ -290,6 +295,11 @@ window.WLW_CATALOG = {
         "title": "Official Competition",
         "year": 2021,
         "poster": "official-competition.jpg"
+      },
+      {
+        "title": "In the Company of Women",
+        "year": 2023,
+        "poster": "in-the-company-of-women.jpg"
       }
     ]
   },
@@ -749,6 +759,11 @@ window.WLW_CATALOG = {
         "title": "Senza Fine",
         "year": 2008,
         "poster": "senza-fine.jpg"
+      },
+      {
+        "title": "The Others",
+        "year": 1969,
+        "poster": "the-others.jpg"
       }
     ]
   },
@@ -812,6 +827,11 @@ window.WLW_CATALOG = {
         "title": "Heavenly Creatures",
         "year": 1994,
         "poster": "heavenly-creatures.jpg"
+      },
+      {
+        "title": "Big Girls Don't Cry",
+        "year": 2026,
+        "poster": "big-girls-dont-cry.jpg"
       }
     ]
   },
@@ -851,6 +871,16 @@ window.WLW_CATALOG = {
         "title": "One in a Thousand",
         "year": 2020,
         "poster": "one-in-a-thousand.jpg"
+      },
+      {
+        "title": "The Quietude",
+        "year": 2018,
+        "poster": "the-quietude.jpg"
+      },
+      {
+        "title": "Young and Wild",
+        "year": 2012,
+        "poster": "young-and-wild.jpg"
       }
     ]
   },
@@ -917,7 +947,17 @@ window.WLW_CATALOG = {
   "title": "Nova & Alice",
   "year": 2024,
   "poster": "nova-and-alice.jpg"
-}
+},
+      {
+        "title": "Girl with Hyacinths",
+        "year": 1950,
+        "poster": "girl-with-hyacinths.jpg"
+      },
+      {
+        "title": "Prejudice and Pride",
+        "year": 2022,
+        "poster": "prejudice-and-pride.jpg"
+      }
     ]
   },
   "UK": {
@@ -1089,7 +1129,17 @@ window.WLW_CATALOG = {
   "title": "The Miseducation of Cameron Post",
   "year": 2018,
   "poster": "the-miseducation-of-cameron-post.jpg"
-}
+},
+      {
+        "title": "Nina's Heavenly Delights",
+        "year": 2006,
+        "poster": "ninas-heavenly-delights.jpg"
+      },
+      {
+        "title": "Mrs. Dalloway",
+        "year": 1997,
+        "poster": "mrs-dalloway.jpg"
+      }
     ]
   },
   "USA": {
