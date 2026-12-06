@@ -683,6 +683,18 @@ window.WLW_CATALOG = {
       }
     ]
   },
+  "HUN": {
+    "code": "HUN",
+    "title": "HUN",
+    "type": "country",
+    "movies": [
+      {
+        "title": "Another Way",
+        "year": 1982,
+        "poster": "another-way.jpg"
+      }
+    ]
+  },
   "IRE": {
     "code": "IRE",
     "title": "IRE",
@@ -957,6 +969,18 @@ window.WLW_CATALOG = {
         "title": "Prejudice and Pride",
         "year": 2022,
         "poster": "prejudice-and-pride.jpg"
+      }
+    ]
+  },
+  "TUR": {
+    "code": "TUR",
+    "title": "TUR",
+    "type": "country",
+    "movies": [
+      {
+        "title": "Love, Spells and All That",
+        "year": 2021,
+        "poster": "love-spells-and-all-that.jpg"
       }
     ]
   },
