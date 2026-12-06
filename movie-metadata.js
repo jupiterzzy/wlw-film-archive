@@ -4389,5 +4389,142 @@ window.WLW_MOVIE_METADATA = {
     "poster": "https://image.tmdb.org/t/p/w500/zKn3tCS4cZAOWbrjHaAYyDqdkzH.jpg",
     "tmdbId": "14167",
     "posterLanguage": "en"
+  },
+  "Big Girls Don't Cry": {
+    "year": 2026,
+    "aliases": [
+      "大女孩不哭"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
+    "tmdbId": "1477963",
+    "posterLanguage": "en"
+  },
+  "Girl with Hyacinths": {
+    "year": 1950,
+    "aliases": [
+      "Flicka och Hyacinter",
+      "风信子女郎",
+      "風信子女郎"
+    ],
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pwldtf9soO9H7WU4otjDZq4MMXp.jpg",
+    "tmdbId": "81981",
+    "posterLanguage": "sv"
+  },
+  "In the Company of Women": {
+    "year": 2023,
+    "aliases": [
+      "Las buenas compañías"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8oMiqN0LQUNOguRF9im6eHaeRwK.jpg",
+    "tmdbId": "1096751",
+    "posterLanguage": "es"
+  },
+  "Mrs. Dalloway": {
+    "year": 1997,
+    "aliases": [
+      "黛洛维夫人",
+      "黛洛維夫人"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/kJURxFCyfqjTss7vTVMuUobHcye.jpg",
+    "tmdbId": "38904",
+    "posterLanguage": "en"
+  },
+  "Nina's Heavenly Delights": {
+    "year": 2006,
+    "aliases": [
+      "莲娜的甜美生活",
+      "蓮娜的甜美生活"
+    ],
+    "genres": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tK6S01DNg0C1ObAXgb7vtwVZ5Tr.jpg",
+    "tmdbId": "12808",
+    "posterLanguage": "en"
+  },
+  "The Others": {
+    "year": 1969,
+    "aliases": [
+      "Le altre"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/sOOzY9UCPTePJhphiPy5wFVDsRw.jpg",
+    "tmdbId": "354080",
+    "posterLanguage": "it"
+  },
+  "Prejudice and Pride": {
+    "year": 2022,
+    "aliases": [
+      "Fördom & stolthet – en queer filmhistoria",
+      "偏见与骄傲：瑞典酷儿电影史",
+      "偏見與驕傲：瑞典酷兒電影史"
+    ],
+    "genres": [
+      "documentary",
+      "history"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qgxKtpKHYMksMxNWvXOSonSqS5o.jpg",
+    "tmdbId": "874333",
+    "posterLanguage": "sv"
+  },
+  "The Quietude": {
+    "year": 2018,
+    "aliases": [
+      "La quietud",
+      "寂静",
+      "孽慾家族"
+    ],
+    "genres": [
+      "thriller",
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/gpg0U8cedWfwaAMjacXKOacFlrE.jpg",
+    "tmdbId": "482936",
+    "posterLanguage": "es"
+  },
+  "Trago Seu Amor": {
+    "year": 2026,
+    "aliases": [],
+    "genres": [
+      "comedy",
+      "romance",
+      "fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/efxarxk7R7V7YDDxOyHxua51wxk.jpg",
+    "tmdbId": "1368576",
+    "posterLanguage": "pt"
+  },
+  "Young and Wild": {
+    "year": 2012,
+    "aliases": [
+      "Joven y alocada",
+      "年少与轻狂",
+      "年少與輕狂"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/gv51QIOoTftngJK9MUaP6pEHIyO.jpg",
+    "tmdbId": "84354",
+    "posterLanguage": "es"
   }
 };

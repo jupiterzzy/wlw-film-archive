@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:59:33.077Z",
+  "generatedAt": "2026-12-06T10:13:22.316Z",
   "titles": {
     "100 Nights of Hero": {
       "tmdbId": 1354518,
@@ -2815,6 +2815,61 @@
           "character": "Dona Elena de Rivas",
           "order": 7,
           "profilePath": "/4eEGEzG5DWw63nH84xmJgQi5n9k.jpg"
+        }
+      ]
+    },
+    "Big Girls Don't Cry": {
+      "tmdbId": 1477963,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 6100756,
+          "name": "Beatrix Wolfe",
+          "character": "Lana",
+          "order": 4,
+          "profilePath": ""
+        },
+        {
+          "id": 6542360,
+          "name": "Ngataitangirua Hita",
+          "character": "Tia",
+          "order": 6,
+          "profilePath": ""
+        },
+        {
+          "id": 6021102,
+          "name": "Sophia Kirkwood-Smith",
+          "character": "Stevie",
+          "order": 7,
+          "profilePath": ""
+        },
+        {
+          "id": 5625286,
+          "name": "Emile Boyle",
+          "character": "Andy",
+          "order": 9,
+          "profilePath": ""
+        },
+        {
+          "id": 5259807,
+          "name": "Caleb Cameron-Lee",
+          "character": "Willy",
+          "order": 10,
+          "profilePath": ""
+        },
+        {
+          "id": 6542368,
+          "name": "Anna Jury",
+          "character": "Skinny Dipper",
+          "order": 13,
+          "profilePath": ""
+        },
+        {
+          "id": 6542369,
+          "name": "Dwayne Kyle",
+          "character": "Surf Lifeguard",
+          "order": 14,
+          "profilePath": ""
         }
       ]
     },
@@ -7967,6 +8022,19 @@
         }
       ]
     },
+    "Girl with Hyacinths": {
+      "tmdbId": 81981,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 4257891,
+          "name": "Marit Bergson",
+          "character": "Willy Borge's Guest",
+          "order": 15,
+          "profilePath": ""
+        }
+      ]
+    },
     "Girls Like Girls": {
       "tmdbId": 1397485,
       "mediaType": "movie",
@@ -8889,6 +8957,47 @@
           "name": "James Thorne",
           "character": "Michael 1",
           "order": 23,
+          "profilePath": ""
+        }
+      ]
+    },
+    "In the Company of Women": {
+      "tmdbId": 1096751,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 4354031,
+          "name": "Sara Barroeta",
+          "character": "Pili",
+          "order": 4,
+          "profilePath": ""
+        },
+        {
+          "id": 4354033,
+          "name": "Nagore Cenizo",
+          "character": "Asun",
+          "order": 5,
+          "profilePath": ""
+        },
+        {
+          "id": 3258532,
+          "name": "Heren de Lucas",
+          "character": "Maite",
+          "order": 7,
+          "profilePath": "/evbFnf26VnbQexU8y9p0hoZoeOv.jpg"
+        },
+        {
+          "id": 1913531,
+          "name": "Nerea Elizalde",
+          "character": "Begoña",
+          "order": 8,
+          "profilePath": ""
+        },
+        {
+          "id": 2480575,
+          "name": "Garazi Urkola",
+          "character": "Nekane",
+          "order": 15,
           "profilePath": ""
         }
       ]
@@ -11497,6 +11606,33 @@
         }
       ]
     },
+    "Mrs. Dalloway": {
+      "tmdbId": 38904,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 1326487,
+          "name": "Rupert Baker",
+          "character": "Joseph Breitkopf",
+          "order": 21,
+          "profilePath": ""
+        },
+        {
+          "id": 2260850,
+          "name": "Polly Pritchett",
+          "character": "Nursemaid",
+          "order": 23,
+          "profilePath": ""
+        },
+        {
+          "id": 2152037,
+          "name": "Susie Fairfax",
+          "character": "Second Woman by the Lake",
+          "order": 25,
+          "profilePath": ""
+        }
+      ]
+    },
     "Mulholland Drive": {
       "tmdbId": 1018,
       "mediaType": "movie",
@@ -12359,6 +12495,19 @@
           "name": "Leona Walker",
           "character": "Orderly",
           "order": 22,
+          "profilePath": ""
+        }
+      ]
+    },
+    "Nina's Heavenly Delights": {
+      "tmdbId": 12808,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 73711,
+          "name": "Zoe Henretty",
+          "character": "Priya Shah",
+          "order": 8,
           "profilePath": ""
         }
       ]
@@ -13572,6 +13721,26 @@
           "name": "Jenna Phoa",
           "character": "Teen Emma",
           "order": 12,
+          "profilePath": ""
+        }
+      ]
+    },
+    "The Others": {
+      "tmdbId": 354080,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 1495949,
+          "name": "Gabriella D'Olive",
+          "character": "Elvira",
+          "order": 2,
+          "profilePath": "/yhb95P5apwyhwPLCK7QMt6iZZRF.jpg"
+        },
+        {
+          "id": 1092874,
+          "name": "Max Dorian",
+          "character": "Alessandra's colleague",
+          "order": 3,
           "profilePath": ""
         }
       ]
@@ -14993,6 +15162,89 @@
         }
       ]
     },
+    "Prejudice and Pride": {
+      "tmdbId": 874333,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 3398783,
+          "name": "Daniel Humphrey",
+          "character": "Self",
+          "order": 8,
+          "profilePath": ""
+        },
+        {
+          "id": 3398788,
+          "name": "Laura Horak",
+          "character": "Self",
+          "order": 9,
+          "profilePath": ""
+        },
+        {
+          "id": 2180110,
+          "name": "Nils Warnecke",
+          "character": "Self",
+          "order": 10,
+          "profilePath": ""
+        },
+        {
+          "id": 3398782,
+          "name": "Jan Göransson",
+          "character": "Self",
+          "order": 13,
+          "profilePath": ""
+        },
+        {
+          "id": 3398789,
+          "name": "Roger Wilson",
+          "character": "Self",
+          "order": 15,
+          "profilePath": ""
+        },
+        {
+          "id": 3186841,
+          "name": "Barbro Westerholm",
+          "character": "Self",
+          "order": 16,
+          "profilePath": ""
+        },
+        {
+          "id": 2601254,
+          "name": "Jan Hammarlund",
+          "character": "Self",
+          "order": 17,
+          "profilePath": ""
+        },
+        {
+          "id": 3398785,
+          "name": "Louise Wallenberg",
+          "character": "Self",
+          "order": 18,
+          "profilePath": ""
+        },
+        {
+          "id": 3398790,
+          "name": "Mian Lodalen",
+          "character": "Self",
+          "order": 23,
+          "profilePath": ""
+        },
+        {
+          "id": 3398787,
+          "name": "Samuel Girma",
+          "character": "Self",
+          "order": 24,
+          "profilePath": ""
+        },
+        {
+          "id": 3213894,
+          "name": "Magnus Rosborn",
+          "character": "Self",
+          "order": 25,
+          "profilePath": ""
+        }
+      ]
+    },
     "Puccini for Beginners": {
       "tmdbId": 20405,
       "mediaType": "movie",
@@ -15029,6 +15281,117 @@
           "name": "Jean-Biche",
           "character": "Billie Drag",
           "order": 12,
+          "profilePath": ""
+        }
+      ]
+    },
+    "The Quietude": {
+      "tmdbId": 482936,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 1917032,
+          "name": "Isidoro Tolcachir",
+          "character": "Augusto",
+          "order": 5,
+          "profilePath": ""
+        },
+        {
+          "id": 4332781,
+          "name": "Alejandro Viola",
+          "character": "Fiscal",
+          "order": 6,
+          "profilePath": ""
+        },
+        {
+          "id": 4332782,
+          "name": "Noemí Sayago",
+          "character": "Raquel",
+          "order": 7,
+          "profilePath": ""
+        },
+        {
+          "id": 4332783,
+          "name": "Milagros Viado",
+          "character": "Eugenia adolescente",
+          "order": 8,
+          "profilePath": ""
+        },
+        {
+          "id": 4332785,
+          "name": "Tomás Gustavo Guilhem",
+          "character": "Muchacho Playa 1",
+          "order": 10,
+          "profilePath": ""
+        },
+        {
+          "id": 1956401,
+          "name": "Nicasio Galán",
+          "character": "Muchacho Playa 2",
+          "order": 11,
+          "profilePath": ""
+        },
+        {
+          "id": 4332786,
+          "name": "Felipe Ostrofsky",
+          "character": "Vincent adolescente",
+          "order": 12,
+          "profilePath": ""
+        },
+        {
+          "id": 4332787,
+          "name": "María Cristina Piovesan",
+          "character": "Enfermera Augusto Turno Día",
+          "order": 13,
+          "profilePath": ""
+        },
+        {
+          "id": 1779860,
+          "name": "Carlos Rivkin",
+          "character": "Nicanor",
+          "order": 14,
+          "profilePath": "/iBWUctkaTz84tkPbaB6X0BCjxgE.jpg"
+        },
+        {
+          "id": 4332788,
+          "name": "Marcos Pitrau",
+          "character": "Hijo menor Esteban",
+          "order": 15,
+          "profilePath": ""
+        },
+        {
+          "id": 4332789,
+          "name": "Christian Martin Torres",
+          "character": "Policía",
+          "order": 16,
+          "profilePath": ""
+        },
+        {
+          "id": 4332790,
+          "name": "Araceli Viana",
+          "character": "Enfermera Augusto Turno Noche",
+          "order": 17,
+          "profilePath": ""
+        },
+        {
+          "id": 3084583,
+          "name": "Daniel Juan di Cocco",
+          "character": "Abogado",
+          "order": 18,
+          "profilePath": ""
+        },
+        {
+          "id": 4332791,
+          "name": "Jorge Somma",
+          "character": "Empleado Funeraria",
+          "order": 20,
+          "profilePath": ""
+        },
+        {
+          "id": 4332792,
+          "name": "Julie Boute",
+          "character": "Doctora Francesa",
+          "order": 21,
           "profilePath": ""
         }
       ]
@@ -16884,6 +17247,124 @@
           "name": "Anatole Broyard",
           "character": "Self (uncredited)",
           "order": 9,
+          "profilePath": ""
+        }
+      ]
+    },
+    "Trago Seu Amor": {
+      "tmdbId": 1368576,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 2148353,
+          "name": "Daniel Curi",
+          "character": "Miado Promotor",
+          "order": 6,
+          "profilePath": ""
+        },
+        {
+          "id": 5403070,
+          "name": "Luiza Rosa",
+          "character": "Amiga da Cliente 1",
+          "order": 8,
+          "profilePath": "/rd99MrRrq11ynwcTixz1paoUiyM.jpg"
+        },
+        {
+          "id": 5712915,
+          "name": "Vênus Berliner",
+          "character": "Cliente #2",
+          "order": 9,
+          "profilePath": ""
+        },
+        {
+          "id": 4873328,
+          "name": "João Mabial",
+          "character": "Cliente #3",
+          "order": 10,
+          "profilePath": ""
+        },
+        {
+          "id": 4549897,
+          "name": "Letícia Fudissaku",
+          "character": "Cliente #4",
+          "order": 11,
+          "profilePath": ""
+        },
+        {
+          "id": 5827291,
+          "name": "Daniela Duschenes",
+          "character": "Cliente #5",
+          "order": 12,
+          "profilePath": ""
+        },
+        {
+          "id": 5827293,
+          "name": "Bia de Franco",
+          "character": "Alvo #3 Boate",
+          "order": 18,
+          "profilePath": ""
+        },
+        {
+          "id": 1317273,
+          "name": "Marcos Martins",
+          "character": "Alvo #4 Boate",
+          "order": 19,
+          "profilePath": ""
+        },
+        {
+          "id": 5827295,
+          "name": "Vicente Tuchinski",
+          "character": "Alvo #6 Boate",
+          "order": 21,
+          "profilePath": ""
+        },
+        {
+          "id": 5827296,
+          "name": "Bruno Chiari",
+          "character": "Alvo #7 Boate",
+          "order": 22,
+          "profilePath": ""
+        },
+        {
+          "id": 1210438,
+          "name": "Cristina Neves",
+          "character": "Alvo #8 Desfem",
+          "order": 23,
+          "profilePath": ""
+        },
+        {
+          "id": 5827297,
+          "name": "Guga Nascimento",
+          "character": "Alvo #9 Barbudo Karaokê",
+          "order": 24,
+          "profilePath": ""
+        },
+        {
+          "id": 5827298,
+          "name": "Kay Marinho",
+          "character": "Jovem Último da Fila",
+          "order": 26,
+          "profilePath": ""
+        },
+        {
+          "id": 3880149,
+          "name": "Ana Boeckel",
+          "character": "Garçonete",
+          "order": 27,
+          "profilePath": "/kEN42izYKJgE4lUkLQe6RlmiRl2.jpg"
+        },
+        {
+          "id": 5827299,
+          "name": "Marco Guigan",
+          "character": "Garçom",
+          "order": 29,
+          "profilePath": ""
+        },
+        {
+          "id": 5827301,
+          "name": "Amanda Roque",
+          "character": "Amiga da René Karaokê",
+          "order": 31,
           "profilePath": ""
         }
       ]
@@ -21376,6 +21857,82 @@
           "name": "Damien Sabatier",
           "character": "Damien",
           "order": 13,
+          "profilePath": ""
+        }
+      ]
+    },
+    "Young and Wild": {
+      "tmdbId": 84354,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 1106195,
+          "name": "Jesús Briceño",
+          "character": "Young Pastor",
+          "order": 15,
+          "profilePath": ""
+        },
+        {
+          "id": 2512865,
+          "name": "Macarena Neira",
+          "character": "Sofía",
+          "order": 23,
+          "profilePath": ""
+        },
+        {
+          "id": 2064798,
+          "name": "Cristián Hidalgo",
+          "character": "Leader 2",
+          "order": 27,
+          "profilePath": ""
+        },
+        {
+          "id": 2718494,
+          "name": "Juan Carlos Cáceres",
+          "character": "Dario",
+          "order": 28,
+          "profilePath": ""
+        },
+        {
+          "id": 1694483,
+          "name": "Macarena Saquel",
+          "character": "Planting Woman",
+          "order": 30,
+          "profilePath": ""
+        },
+        {
+          "id": 2711656,
+          "name": "María de la Luz Prat",
+          "character": "Actress 1",
+          "order": 32,
+          "profilePath": ""
+        },
+        {
+          "id": 1364025,
+          "name": "Pablo Vila",
+          "character": "Actor 1",
+          "order": 33,
+          "profilePath": ""
+        },
+        {
+          "id": 2710422,
+          "name": "Luis Riveros",
+          "character": "Thief",
+          "order": 36,
+          "profilePath": ""
+        },
+        {
+          "id": 2650458,
+          "name": "Valeria Goffreri",
+          "character": "Bus Passenger",
+          "order": 42,
+          "profilePath": ""
+        },
+        {
+          "id": 2636378,
+          "name": "Rodrigo Carrasco",
+          "character": "Thief",
+          "order": 44,
           "profilePath": ""
         }
       ]
