@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="查看尚未添加百度网盘分享链接的 WLW 电影。" />
+    <title>无资源 · WLW Film Archive</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./listing.css" />
+  </head>
+  <body class="listing-page">
+    <header class="listing-header">
+      <a href="./index.html">WLW FILM ARCHIVE</a>
+      <nav><a href="./index.html">首页</a></nav>
+    </header>
+
+    <main class="listing-main">
+      <div class="listing-title-row">
+        <h1>无资源</h1>
+        <p id="missing-count" aria-live="polite"></p>
+      </div>
+      <div class="listing-grid" id="listing-grid"></div>
+      <nav class="listing-pagination" id="listing-pagination" aria-label="页面"></nav>
+      <p id="empty-message" hidden>所有电影都已添加百度网盘分享链接。</p>
+    </main>
+
+    <template id="listing-card-template">
+      <article class="movie-card">
+        <a class="poster-link" href="#" aria-label="电影详情暂未制作">
+          <span class="poster-placeholder" aria-hidden="true">IMAGE</span>
+        </a>
+        <div class="movie-copy">
+          <h3><a href="#"></a></h3>
+          <p class="movie-meta"></p>
+        </div>
+      </article>
+    </template>
+
+    <script src="./catalog-data.js"></script>
+    <script src="./movie-resources.js"></script>
+    <script src="./movie-metadata.js"></script>
+    <script src="./movie-data-utils.js"></script>
+    <script src="./no-resources.js"></script>
+    <script src="./history-nav.js"></script>
+  </body>
+</html>
