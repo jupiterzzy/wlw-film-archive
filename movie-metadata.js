@@ -1485,7 +1485,7 @@ window.WLW_MOVIE_METADATA = {
       "柏林情事",
       "Interno berlinese"
     ],
-    "poster": "https://image.tmdb.org/t/p/w500/6a6oz6Xvcgg7yKSHPRnr7O1qjms.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/nGrmhFawivh9gPQjYSqBdYqQRZ.jpg",
     "tmdbId": "94754",
     "posterLanguage": "it",
     "genres": [
@@ -2011,7 +2011,7 @@ window.WLW_MOVIE_METADATA = {
       "浪跡女孩",
       "走佬自由鳥"
     ],
-    "poster": "https://image.tmdb.org/t/p/w500/6QPKmqntFgLm6sB47AtSelEGGPM.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/yDKL1c2NWTLJdOqePBopU0wltIl.jpg",
     "tmdbId": "957304",
     "posterLanguage": "en",
     "genres": [
@@ -2286,10 +2286,11 @@ window.WLW_MOVIE_METADATA = {
       "The Fanatic Search 2 - A Girl Thing"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/pJDSHOhvY02NQusyo9jWWOUZX6W.jpg",
-    "tmdbId": "70472",
+    "tmdbId": "1510350",
     "posterLanguage": "en",
     "genres": [
-      "documentary"
+      "comedy",
+      "romance"
     ]
   },
   "A Great Ride": {
@@ -2919,7 +2920,8 @@ window.WLW_MOVIE_METADATA = {
   "Girls Like Girls": {
     "year": 2026,
     "aliases": [
-      "互爱女孩"
+      "互爱女孩",
+      "葛兒絲萊克葛兒絲"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
     "tmdbId": "1397485",
@@ -4553,5 +4555,97 @@ window.WLW_MOVIE_METADATA = {
     "poster": "https://image.tmdb.org/t/p/w500/jOSqkvmwk3YFOxNS18xPsZpmmNx.jpg",
     "tmdbId": "636553",
     "posterLanguage": "tr"
+  },
+  "4 First Dates": {
+    "year": 2026,
+    "aliases": [
+      "寻爱四次方"
+    ],
+    "genres": [
+      "romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/SZnZ16zDYvp7pdVLVc2Owza59R.jpg",
+    "tmdbId": "1568748",
+    "posterLanguage": "en"
+  },
+  "The Arrangement": {
+    "year": 2025,
+    "aliases": [],
+    "genres": [
+      "thriller",
+      "horror",
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/f24hlqclwg55BtUoiJM1vD7rNK6.jpg",
+    "tmdbId": "1601641",
+    "posterLanguage": "en"
+  },
+  "Butterfly": {
+    "year": 2004,
+    "aliases": [
+      "蝴蝶"
+    ],
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/eIUa7LFUD660gKUKsohAXimtj1u.jpg",
+    "tmdbId": "19935",
+    "posterLanguage": "cn"
+  },
+  "Dead Lover": {
+    "year": 2025,
+    "aliases": [
+      "爱人已死"
+    ],
+    "genres": [
+      "horror",
+      "comedy",
+      "romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mbvP4f6BU923NGfqjpOJcJih3i6.jpg",
+    "tmdbId": "1073973",
+    "posterLanguage": "en"
+  },
+  "Girl, Interrupted": {
+    "year": 1999,
+    "aliases": [
+      "移魂女郎",
+      "女生向前走",
+      "我有冇問題"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/dOBdatHIVppvmRFw2z7bf9VKJr9.jpg",
+    "tmdbId": "3558",
+    "posterLanguage": "en"
+  },
+  "Serpentine Pink": {
+    "year": 2025,
+    "aliases": [
+      "蛇纹粉"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aZECFmdTbrBwIkHqciMiNGDPntq.jpg",
+    "tmdbId": "1019417",
+    "posterLanguage": "en"
+  },
+  "Twisted": {
+    "year": 2026,
+    "aliases": [
+      "恐怖买家",
+      "扭曲遊戲"
+    ],
+    "genres": [
+      "horror",
+      "thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/rF6txsM6cgF9vg6Ra5sNbkvUwrw.jpg",
+    "tmdbId": "1373198",
+    "posterLanguage": "en"
   }
 };

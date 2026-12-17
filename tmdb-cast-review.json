@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:21:22.813Z",
+  "generatedAt": "2026-12-17T03:56:38.946Z",
   "titles": {
     "100 Nights of Hero": {
       "tmdbId": 1354518,
@@ -31,6 +31,47 @@
           "name": "Brian Francis",
           "character": "Peasant (uncredited)",
           "order": 24,
+          "profilePath": ""
+        }
+      ]
+    },
+    "4 First Dates": {
+      "tmdbId": 1568748,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 4515445,
+          "name": "Jordyn Grubisic",
+          "character": "",
+          "order": 1,
+          "profilePath": ""
+        },
+        {
+          "id": 5166394,
+          "name": "Hilary Boyce",
+          "character": "",
+          "order": 2,
+          "profilePath": ""
+        },
+        {
+          "id": 5772453,
+          "name": "Rachel Levin",
+          "character": "",
+          "order": 3,
+          "profilePath": ""
+        },
+        {
+          "id": 4591981,
+          "name": "Bridget Morrison",
+          "character": "",
+          "order": 4,
+          "profilePath": "/a5NXWHIrXxHHLFwpcTc4F1MN02a.jpg"
+        },
+        {
+          "id": 5772464,
+          "name": "Shayni Inez Zen",
+          "character": "",
+          "order": 5,
           "profilePath": ""
         }
       ]
@@ -224,42 +265,21 @@
       ]
     },
     "A Girl Thing": {
-      "tmdbId": 70472,
+      "tmdbId": 1510350,
       "mediaType": "movie",
       "candidates": [
         {
-          "id": 5905701,
-          "name": "Shawn Raboutou",
-          "character": "Self",
-          "order": 6,
+          "id": 2243373,
+          "name": "Loran Mamo",
+          "character": "Charlie",
+          "order": 0,
           "profilePath": ""
         },
         {
-          "id": 1306506,
-          "name": "Berta Martin",
-          "character": "Self",
-          "order": 8,
-          "profilePath": ""
-        },
-        {
-          "id": 1306505,
-          "name": "Pati Blasco",
-          "character": "Self",
-          "order": 11,
-          "profilePath": ""
-        },
-        {
-          "id": 5905714,
-          "name": "Bruna Triay",
-          "character": "Self",
-          "order": 13,
-          "profilePath": ""
-        },
-        {
-          "id": 1306502,
-          "name": "Martina Cufar",
-          "character": "Self",
-          "order": 14,
+          "id": 4891545,
+          "name": "Grace Campbell",
+          "character": "Ingrid",
+          "order": 1,
           "profilePath": ""
         }
       ]
@@ -779,7 +799,7 @@
           "name": "Gabriel Dahmani",
           "character": "Djibril Sami",
           "order": 8,
-          "profilePath": "/rbWYaLoZThJYL9MIZeXXJxc2nvn.jpg"
+          "profilePath": "/dLeyKAZ1lqEMHX8oqos2wz2o2V2.jpg"
         },
         {
           "id": 6132400,
@@ -1188,6 +1208,40 @@
           "character": "Hipster (uncredited)",
           "order": 38,
           "profilePath": ""
+        }
+      ]
+    },
+    "The Arrangement": {
+      "tmdbId": 1601641,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 5571303,
+          "name": "Sofia Salinas",
+          "character": "Anna",
+          "order": 0,
+          "profilePath": "/cQB3CMrRHJ61mQ5bDfbI0ERVzCB.jpg"
+        },
+        {
+          "id": 5889833,
+          "name": "Derek Freeman",
+          "character": "Nate",
+          "order": 2,
+          "profilePath": "/lTG3eCSeNhB0zv8dMqbvEEZc96j.jpg"
+        },
+        {
+          "id": 5571289,
+          "name": "Bryan Rodriguez",
+          "character": "Tyler",
+          "order": 3,
+          "profilePath": "/4g1fcRgmdKjX0UJxoDbLtrW1g23.jpg"
+        },
+        {
+          "id": 5889835,
+          "name": "Ethan Acosta",
+          "character": "The Clock",
+          "order": 5,
+          "profilePath": "/nE0WLmFgMC9ir7vyIwJCwTH01l2.jpg"
         }
       ]
     },
@@ -3250,13 +3304,6 @@
           "profilePath": ""
         },
         {
-          "id": 2445950,
-          "name": "Jeff Angel",
-          "character": "Uncle Keith",
-          "order": 19,
-          "profilePath": "/wejqsVegI79aBY8FGORUEHP220m.jpg"
-        },
-        {
           "id": 4772512,
           "name": "Karen Shumway",
           "character": "Aunt",
@@ -3984,6 +4031,33 @@
           "name": "Niki York",
           "character": "Cheerleader",
           "order": 73,
+          "profilePath": ""
+        }
+      ]
+    },
+    "Butterfly": {
+      "tmdbId": 19935,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 1611494,
+          "name": "Lau Hung-Dau",
+          "character": "Flavia's Mother",
+          "order": 7,
+          "profilePath": ""
+        },
+        {
+          "id": 1801881,
+          "name": "Jennifer Kong",
+          "character": "Samantha",
+          "order": 9,
+          "profilePath": ""
+        },
+        {
+          "id": 1801882,
+          "name": "Zeni Wong",
+          "character": "Muriel",
+          "order": 10,
           "profilePath": ""
         }
       ]
@@ -5506,13 +5580,6 @@
       "tmdbId": 1228682,
       "mediaType": "movie",
       "candidates": [
-        {
-          "id": 2221379,
-          "name": "Brynjar Åbel Bandlien",
-          "character": "Dance Instructor",
-          "order": 8,
-          "profilePath": "/8kTHBUzm2DYmE5qzsNIajHhWuYg.jpg"
-        },
         {
           "id": 4963230,
           "name": "Nadia Bonnevie",
@@ -8035,6 +8102,68 @@
         }
       ]
     },
+    "Girl, Interrupted": {
+      "tmdbId": 3558,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 4843208,
+          "name": "Christian Monroe",
+          "character": "Ronny",
+          "order": 22,
+          "profilePath": ""
+        },
+        {
+          "id": 4843209,
+          "name": "Christopher Grimaldi",
+          "character": "ER Resident",
+          "order": 26,
+          "profilePath": ""
+        },
+        {
+          "id": 4843211,
+          "name": "John Kirkman",
+          "character": "Jack",
+          "order": 29,
+          "profilePath": ""
+        },
+        {
+          "id": 1945649,
+          "name": "Marilyn Spanier",
+          "character": "Miss Plimack",
+          "order": 35,
+          "profilePath": ""
+        },
+        {
+          "id": 4843220,
+          "name": "Allen Strange",
+          "character": "Principal",
+          "order": 37,
+          "profilePath": ""
+        },
+        {
+          "id": 4843221,
+          "name": "Spencer Gates",
+          "character": "British Teacher",
+          "order": 38,
+          "profilePath": ""
+        },
+        {
+          "id": 188313,
+          "name": "Irene Longshore",
+          "character": "Connie",
+          "order": 46,
+          "profilePath": ""
+        },
+        {
+          "id": 4843233,
+          "name": "Jonathan Martin Spirk",
+          "character": "Tough Guy",
+          "order": 48,
+          "profilePath": ""
+        }
+      ]
+    },
     "Girls Like Girls": {
       "tmdbId": 1397485,
       "mediaType": "movie",
@@ -9103,13 +9232,6 @@
       "tmdbId": 993495,
       "mediaType": "movie",
       "candidates": [
-        {
-          "id": 1555060,
-          "name": "Dakore Egbuson-Akande",
-          "character": "Mrs. Coker",
-          "order": 0,
-          "profilePath": "/yphrRDHmJldCdEvhYyb8sqFYkbN.jpg"
-        },
         {
           "id": 3605396,
           "name": "Christian Paul",
@@ -12846,7 +12968,7 @@
           "name": "Nettie Kraft",
           "character": "Friend of Noras' (uncredited)",
           "order": 44,
-          "profilePath": ""
+          "profilePath": "/5s4t44JQa1YLbXqKyy99QLeBgdv.jpg"
         },
         {
           "id": 1875186,
@@ -15056,13 +15178,6 @@
           "character": "Fergus Guard",
           "order": 43,
           "profilePath": ""
-        },
-        {
-          "id": 4103732,
-          "name": "Francis Dobrisky",
-          "character": "Major General Harris (uncredited)",
-          "order": 45,
-          "profilePath": ""
         }
       ]
     },
@@ -15281,6 +15396,13 @@
           "name": "Jean-Biche",
           "character": "Billie Drag",
           "order": 12,
+          "profilePath": ""
+        },
+        {
+          "id": 6745414,
+          "name": "emilie belalia",
+          "character": "Une spectatrice de la finale starlettes en herbes",
+          "order": 15,
           "profilePath": ""
         }
       ]
@@ -16074,6 +16196,19 @@
           "name": "Dylan Warren",
           "character": "Demon DJ",
           "order": 16,
+          "profilePath": ""
+        }
+      ]
+    },
+    "Serpentine Pink": {
+      "tmdbId": 1019417,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 2477004,
+          "name": "Sabina Zúñiga Varela",
+          "character": "Jaymee",
+          "order": 0,
           "profilePath": ""
         }
       ]
@@ -17488,6 +17623,54 @@
           "name": "Colin Sanders",
           "character": "Haircutter",
           "order": 17,
+          "profilePath": ""
+        }
+      ]
+    },
+    "Twisted": {
+      "tmdbId": 1373198,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 4297172,
+          "name": "Victor Del Rio",
+          "character": "Zac",
+          "order": 10,
+          "profilePath": "/keJn8BbkYuE81CiKLb0AiX3u64R.jpg"
+        },
+        {
+          "id": 2861449,
+          "name": "Hari Bhaskar",
+          "character": "Young Surgeon",
+          "order": 13,
+          "profilePath": ""
+        },
+        {
+          "id": 5992276,
+          "name": "Cole Staggs",
+          "character": "Anesthesiologist",
+          "order": 15,
+          "profilePath": ""
+        },
+        {
+          "id": 5992278,
+          "name": "John Stessel",
+          "character": "Home Buyer 1",
+          "order": 16,
+          "profilePath": ""
+        },
+        {
+          "id": 5992279,
+          "name": "Nancy Bousman",
+          "character": "Home Buyer 2",
+          "order": 18,
+          "profilePath": ""
+        },
+        {
+          "id": 5098866,
+          "name": "Kristina Krasniqi",
+          "character": "Jennifer (Patient) [as Kristina Krasnigi]",
+          "order": 19,
           "profilePath": ""
         }
       ]
@@ -19410,13 +19593,6 @@
           "character": "Dancer",
           "order": 254,
           "profilePath": ""
-        },
-        {
-          "id": 3235091,
-          "name": "Mette Linturi",
-          "character": "Dancer",
-          "order": 255,
-          "profilePath": "/g9Vni0NHqnZ63GpYoxvpgDZJL7J.jpg"
         },
         {
           "id": 5152895,
