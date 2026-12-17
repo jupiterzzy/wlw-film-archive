@@ -81,7 +81,12 @@ window.WLW_CATALOG = {
         "title": "All of a Sudden",
         "year": 2026,
         "poster": "all-of-a-sudden.jpg"
-      }
+      },
+       {
+    "title": "Butterfly",
+    "year": 2004,
+    "poster": "butterfly.jpg"
+  }
     ]
   },
   "AUS": {
@@ -103,7 +108,12 @@ window.WLW_CATALOG = {
         "title": "Skin Deep",
         "year": 2015,
         "poster": "skin-deep.jpg"
-      }
+      },
+      {
+    "title": "4 First Dates",
+    "year": 2026,
+    "poster": "4-first-dates.jpg"
+  }
     ]
   },
   "AUT": {
@@ -549,7 +559,12 @@ window.WLW_CATALOG = {
         "title": "The Page Turner",
         "year": 2006,
         "poster": "the-page-turner.jpg"
-      }
+      },
+      {
+    "title": "The Arrangement",
+    "year": 2025,
+    "poster": "the-arrangement.jpg"
+  }
     ]
   },
   "GEO": {
@@ -1845,7 +1860,27 @@ window.WLW_CATALOG = {
         "title": "Standing Still",
         "year": 2005,
         "poster": "standing-still.jpg"
-      }
+      },
+       {
+    "title": "Girl, Interrupted",
+    "year": 1999,
+    "poster": "girl-interrupted.jpg"
+  },
+  {
+    "title": "Twisted",
+    "year": 2026,
+    "poster": "twisted.jpg"
+  },
+      {
+    "title": "Serpentine Pink",
+    "year": 2025,
+    "poster": "serpentine-pink.jpg"
+  },
+  {
+    "title": "Dead Lover",
+    "year": 2025,
+    "poster": "dead-lover.jpg"
+  }
     ]
   }
 };
