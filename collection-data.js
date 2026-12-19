@@ -15,7 +15,8 @@ window.WLW_COLLECTIONS = [
       "Bloomington",
       "Intermission", 
       "Montreal, My Beautiful",
-    "Carol"
+    "Carol",
+      "Four Minutes"
       
     ]
   },
