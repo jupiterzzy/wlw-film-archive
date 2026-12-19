@@ -2038,7 +2038,7 @@ window.WLW_MOVIE_METADATA = {
     "aliases": [
       "艾琳"
     ],
-    "poster": "https://image.tmdb.org/t/p/w500/x6kedRqcj8jH0cik9p1jzkDwZvM.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/mlYBMEDysGlEcui19a00XMSs4V1.jpg",
     "tmdbId": "664341",
     "posterLanguage": "en",
     "genres": [
@@ -2286,11 +2286,10 @@ window.WLW_MOVIE_METADATA = {
       "The Fanatic Search 2 - A Girl Thing"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/pJDSHOhvY02NQusyo9jWWOUZX6W.jpg",
-    "tmdbId": "1510350",
+    "tmdbId": "70472",
     "posterLanguage": "en",
     "genres": [
-      "comedy",
-      "romance"
+      "documentary"
     ]
   },
   "A Great Ride": {
@@ -3619,13 +3618,15 @@ window.WLW_MOVIE_METADATA = {
   "Whistle": {
     "year": 2026,
     "yearOverride": 2026,
-    "aliases": [],
-    "poster": "https://prorom.com/storage/images/movies/image_en_5febbee5bb3d50cd725ef82bac0052e016287-lg.jpg",
+    "aliases": [
+      "索命哨"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vgonf5kGsiijUBjzxKTvechhT28.jpg",
     "tmdbId": "1193501",
     "posterLanguage": "en",
     "genres": [
       "horror",
-      "thriller"
+      "mystery"
     ]
   },
   "Wild Nights with Emily": {
@@ -4236,7 +4237,9 @@ window.WLW_MOVIE_METADATA = {
     "genres": [
       "drama",
       "romance"
-    ]
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/lYAakBJYxOklhzuGCmta4958ZbO.jpg",
+    "posterLanguage": "zh"
   },
   "The Female Closet": {
     "year": 1998,
@@ -4307,7 +4310,9 @@ window.WLW_MOVIE_METADATA = {
   },
   "Meeting Marsha": {
     "year": 2026,
-    "aliases": [],
+    "aliases": [
+      "拜见星妈"
+    ],
     "genres": [
       "comedy",
       "drama"

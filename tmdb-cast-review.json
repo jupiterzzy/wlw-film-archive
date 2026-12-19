@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:56:38.946Z",
+  "generatedAt": "2026-12-19T08:49:17.543Z",
   "titles": {
     "100 Nights of Hero": {
       "tmdbId": 1354518,
@@ -265,21 +265,42 @@
       ]
     },
     "A Girl Thing": {
-      "tmdbId": 1510350,
+      "tmdbId": 70472,
       "mediaType": "movie",
       "candidates": [
         {
-          "id": 2243373,
-          "name": "Loran Mamo",
-          "character": "Charlie",
-          "order": 0,
+          "id": 5905701,
+          "name": "Shawn Raboutou",
+          "character": "Self",
+          "order": 6,
           "profilePath": ""
         },
         {
-          "id": 4891545,
-          "name": "Grace Campbell",
-          "character": "Ingrid",
-          "order": 1,
+          "id": 1306506,
+          "name": "Berta Martin",
+          "character": "Self",
+          "order": 8,
+          "profilePath": ""
+        },
+        {
+          "id": 1306505,
+          "name": "Pati Blasco",
+          "character": "Self",
+          "order": 11,
+          "profilePath": ""
+        },
+        {
+          "id": 5905714,
+          "name": "Bruna Triay",
+          "character": "Self",
+          "order": 13,
+          "profilePath": ""
+        },
+        {
+          "id": 1306502,
+          "name": "Martina Cufar",
+          "character": "Self",
+          "order": 14,
           "profilePath": ""
         }
       ]
@@ -806,14 +827,14 @@
           "name": "Rose Bourdon",
           "character": "Stéphanie",
           "order": 12,
-          "profilePath": ""
+          "profilePath": "/qJ7fdFFHJ6uuwMhaerD1m0Vjivv.jpg"
         },
         {
           "id": 2179914,
           "name": "Geneviève Emanuelli",
           "character": "Micheline",
           "order": 14,
-          "profilePath": "/pcAqqoYl3gpUbFgGOYFUpbrXKzJ.jpg"
+          "profilePath": "/j3MjImWRO2xBOOQNDdtho66Uobg.jpg"
         },
         {
           "id": 6397253,
@@ -1019,13 +1040,6 @@
           "name": "Alejandro Cabrera Rosales",
           "character": "Chief Magnus",
           "order": 1,
-          "profilePath": ""
-        },
-        {
-          "id": 5577864,
-          "name": "Alfredo Araujo",
-          "character": "Officer Wagner",
-          "order": 2,
           "profilePath": ""
         },
         {
@@ -5537,7 +5551,7 @@
           "name": "Paula García Lara",
           "character": "Esther",
           "order": 3,
-          "profilePath": "/9YZsdSP5LdPfxdHh0cFRIeWfCwx.jpg"
+          "profilePath": ""
         },
         {
           "id": 5711709,
@@ -6354,7 +6368,7 @@
           "name": "Roberto Leal",
           "character": "Cura de Dumbría",
           "order": 14,
-          "profilePath": "/2CaKkXPic3hvwLf5seZyc3eGRvf.jpg"
+          "profilePath": ""
         },
         {
           "id": 3474056,
@@ -6514,20 +6528,68 @@
           "name": "Chus Leiva",
           "character": "Infermera",
           "order": 14,
-          "profilePath": "/jS0uFQ9JlCNWDHKkc33793FGNd3.jpg"
+          "profilePath": ""
         },
         {
           "id": 3377501,
           "name": "Mónica Moreira",
           "character": "Infermera",
           "order": 15,
-          "profilePath": "/l9lb6vuJesMjqEaYHWno3Q7kCti.jpg"
+          "profilePath": ""
         },
         {
           "id": 1386967,
           "name": "Carles Sales",
           "character": "Avi Asia",
           "order": 16,
+          "profilePath": ""
+        }
+      ]
+    },
+    "Ephemera": {
+      "tmdbId": 1675324,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 6610350,
+          "name": "Liu Zhengyi",
+          "character": "Noodle Shop Owner",
+          "order": 2,
+          "profilePath": ""
+        },
+        {
+          "id": 6149505,
+          "name": "Yinx Zhou",
+          "character": "Queer Couple at the Bistro",
+          "order": 3,
+          "profilePath": ""
+        },
+        {
+          "id": 6610354,
+          "name": "Fan Chen",
+          "character": "Queer Couple at the Bistro",
+          "order": 4,
+          "profilePath": ""
+        },
+        {
+          "id": 6610355,
+          "name": "Jellyeeee",
+          "character": "Singer at the Club",
+          "order": 5,
+          "profilePath": ""
+        },
+        {
+          "id": 6610356,
+          "name": "Wenchu",
+          "character": "Either (Republican Security Guard)",
+          "order": 6,
+          "profilePath": ""
+        },
+        {
+          "id": 4146314,
+          "name": "Yi Xiong",
+          "character": "Coffee Shop Barista",
+          "order": 7,
           "profilePath": ""
         }
       ]
@@ -13157,7 +13219,7 @@
           "name": "Jean Dominikowski",
           "character": "Felix's Self-defense Coach",
           "order": 10,
-          "profilePath": "/m1E5GijIC3aXabRkqAxvkYYIuPB.jpg"
+          "profilePath": ""
         },
         {
           "id": 3224246,
@@ -18476,6 +18538,19 @@
           "character": "Iron Swinger #2",
           "order": 18,
           "profilePath": ""
+        }
+      ]
+    },
+    "Whistle": {
+      "tmdbId": 1193501,
+      "mediaType": "movie",
+      "candidates": [
+        {
+          "id": 1849356,
+          "name": "Christine Sahely",
+          "character": "Principal Flynn",
+          "order": 12,
+          "profilePath": "/p64JAgh9xbC6FIAHLr7JDO2lnk5.jpg"
         }
       ]
     },
